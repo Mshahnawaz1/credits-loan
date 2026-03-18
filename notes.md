@@ -32,3 +32,14 @@ TODO: Need to add this after ingestion .
 
 docker compose exec db psql -U postgres -d credit_db -c "SELECT setval('loans_customer_id_seq', (SELECT MAX(id) FROM loans_customer));"
 docker compose exec db psql -U postgres -d credit_db -c "SELECT setval('loans_loan_id_seq', (SELECT MAX(id) FROM loans_loan));"
+
+
+### Git
+```
+git rm -r --cached venv
+# Add to .gitignore
+echo "venv/" >> .gitignore
+# Commit the fix
+git add .gitignore
+git commit -m "remove venv from tracking"   
+```
